@@ -34,6 +34,7 @@
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
+| [1539-kth-missing-positive-number](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/1539-kth-missing-positive-number/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
@@ -55,6 +56,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/1004-max-consecutive-ones-iii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
+| [1539-kth-missing-positive-number](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/1539-kth-missing-positive-number/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
