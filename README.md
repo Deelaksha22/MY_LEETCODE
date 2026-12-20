@@ -38,6 +38,7 @@
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/1539-kth-missing-positive-number/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -212,10 +213,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0581-shortest-unsorted-continuous-subarray/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0581-shortest-unsorted-continuous-subarray/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
