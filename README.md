@@ -9,6 +9,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/1844-replace-all-digits-with-characters/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -141,6 +142,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/1248-count-number-of-nice-subarrays/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -163,6 +165,7 @@
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0011-container-with-most-water/) | Medium |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0581-shortest-unsorted-continuous-subarray/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -213,6 +216,7 @@
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/0977-squares-of-a-sorted-array/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -227,4 +231,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 <!---LeetCode Topics End-->
