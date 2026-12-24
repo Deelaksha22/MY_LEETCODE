@@ -69,6 +69,7 @@
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/0069-sqrtx/) | Easy |
 | [0204-count-primes](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0204-count-primes/) | Medium |
+| [0319-bulb-switcher](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
 | [0371-sum-of-two-integers](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0371-sum-of-two-integers/) | Medium |
 | [0507-perfect-number](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/0507-perfect-number/) | Easy |
 | [1201-ugly-number-iii](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
@@ -235,4 +236,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
