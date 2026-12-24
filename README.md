@@ -25,6 +25,7 @@
 | [0204-count-primes](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0204-count-primes/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/0219-contains-duplicate-ii/) | Easy |
 | [0240-search-a-2d-matrix-ii](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0240-search-a-2d-matrix-ii/) | Medium |
+| [0396-rotate-function](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0396-rotate-function/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/0643-maximum-average-subarray-i/) | Easy |
@@ -71,6 +72,7 @@
 | [0204-count-primes](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0204-count-primes/) | Medium |
 | [0319-bulb-switcher](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
 | [0371-sum-of-two-integers](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0371-sum-of-two-integers/) | Medium |
+| [0396-rotate-function](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0396-rotate-function/) | Medium |
 | [0507-perfect-number](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/0507-perfect-number/) | Easy |
 | [1201-ugly-number-iii](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/1248-count-number-of-nice-subarrays/) | Medium |
@@ -231,6 +233,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0396-rotate-function](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0396-rotate-function/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
