@@ -46,6 +46,7 @@
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3364-minimum-positive-sum-subarray/) | Easy |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -146,6 +147,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -155,6 +157,7 @@
 | ------- | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3360-stone-removal-game/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -220,6 +223,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/0977-squares-of-a-sorted-array/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
