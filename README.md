@@ -11,6 +11,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -81,6 +82,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/2413-smallest-even-multiple/) | Easy |
 | [3360-stone-removal-game](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3360-stone-removal-game/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 ## Newton's Method
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -160,6 +162,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3360-stone-removal-game/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
