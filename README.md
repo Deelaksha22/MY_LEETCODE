@@ -48,6 +48,7 @@
 | [3364-minimum-positive-sum-subarray](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3364-minimum-positive-sum-subarray/) | Easy |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
+| [3904-smallest-stable-index-ii](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/3904-smallest-stable-index-ii/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -138,6 +139,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/1248-count-number-of-nice-subarrays/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3364-minimum-positive-sum-subarray/) | Easy |
+| [3904-smallest-stable-index-ii](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/3904-smallest-stable-index-ii/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
