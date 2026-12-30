@@ -7,6 +7,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0003-longest-substring-without-repeating-characters/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/1844-replace-all-digits-with-characters/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -42,6 +43,7 @@
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/1539-kth-missing-positive-number/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
@@ -149,6 +151,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0930-binary-subarrays-with-sum/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/1248-count-number-of-nice-subarrays/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -251,6 +254,7 @@
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
