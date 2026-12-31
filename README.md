@@ -260,4 +260,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Deelaksha22/LeetCode-Solutions/tree/main/LeetCode/Easy/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
